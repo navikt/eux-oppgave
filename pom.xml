@@ -28,6 +28,7 @@
     <properties>
         <flyway.version>13.15.0</flyway.version>
         <jackson-bom.version>3.3.1</jackson-bom.version>
+        <postgresql.version>42.7.15</postgresql.version>
         <tomcat.version>11.0.30</tomcat.version>
     </properties>
 
@@ -42,6 +43,11 @@
                 <groupId>org.flywaydb</groupId>
                 <artifactId>flyway-database-postgresql</artifactId>
                 <version>${flyway.version}</version>
+            </dependency>
+            <dependency>
+                <groupId>org.postgresql</groupId>
+                <artifactId>postgresql</artifactId>
+                <version>${postgresql.version}</version>
             </dependency>
             <dependency>
                 <groupId>org.apache.tomcat.embed</groupId>
