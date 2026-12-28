@@ -10,9 +10,6 @@
     </parent>
 
     <artifactId>eux-oppgave-persistence</artifactId>
-    <properties>
-        <flyway.version>13.8.1</flyway.version>
-    </properties>
 
     <dependencies>
         <!-- Spring -->
@@ -33,12 +30,10 @@
         <dependency>
             <groupId>org.flywaydb</groupId>
             <artifactId>flyway-core</artifactId>
-            <version>${flyway.version}</version>
         </dependency>
         <dependency>
             <groupId>org.flywaydb</groupId>
             <artifactId>flyway-database-postgresql</artifactId>
-            <version>${flyway.version}</version>
         </dependency>
 
         <!-- Kotlin -->
